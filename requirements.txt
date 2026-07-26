@@ -1,0 +1,7 @@
+nbconvert
+pandoc
+numpy
+scikit-learn
+matplotlib
+pandas
+seaborn
